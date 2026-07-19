@@ -1,0 +1,19 @@
+{
+  "name": "cordova-plugin-admob-skadnetwork",
+  "version": "1.0.0",
+  "description": "Keeps SKAdNetworkItems in the iOS Info.plist up to date with Google AdMob's recommended SKAdNetwork ID list (after_prepare hook).",
+  "cordova": {
+    "id": "cordova-plugin-admob-skadnetwork",
+    "platforms": [
+      "ios"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-ios",
+    "admob",
+    "skadnetwork"
+  ],
+  "author": "yjteam",
+  "license": "MIT"
+}
